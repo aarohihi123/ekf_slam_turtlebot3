@@ -1,0 +1,300 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/robotis/turtlebot/protos/TurtleBot3Burger.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/devices/robotis/protos/RobotisLds01.proto"
+
+WorldInfo {
+  info [
+    "TurtleBot3 Burger in ArUco Arena for State Estimation"
+  ]
+  title "TurtleBot3 ArUco Arena"
+  basicTimeStep 16
+}
+Viewpoint {
+  orientation 0.28912080598677886 -0.8083109297815784 0.5128767886551271 4.8847097660956145
+  position -1.8819939062015392 6.469603920505676 7.766709029558871
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+DEF FLOOR Solid {
+  translation 0.16 0 0
+  children [
+    Shape {
+      geometry Plane {
+        size 4 4
+      }
+    }
+  ]
+  name "floor"
+  boundingObject Plane {
+    size 4 4
+  }
+}
+DEF WALL_NORTH Solid {
+  translation 0 2 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.9
+      }
+      geometry Box {
+        size 4 0.1 1
+      }
+    }
+  ]
+  name "wall_north"
+  boundingObject Box {
+    size 4 0.1 1
+  }
+}
+DEF WALL_SOUTH Solid {
+  translation 0 -2 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.9
+      }
+      geometry Box {
+        size 4 0.1 1
+      }
+    }
+  ]
+  name "wall_south"
+  boundingObject Box {
+    size 4 0.1 1
+  }
+}
+DEF WALL_EAST Solid {
+  translation 2 0 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.9
+      }
+      geometry Box {
+        size 0.1 4 1
+      }
+    }
+  ]
+  name "wall_east"
+  boundingObject Box {
+    size 0.1 4 1
+  }
+}
+DEF WALL_WEST Solid {
+  translation -2 0 0.5
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.9 0.9 0.9
+      }
+      geometry Box {
+        size 0.1 4 1
+      }
+    }
+  ]
+  name "wall_west"
+  boundingObject Box {
+    size 0.1 4 1
+  }
+}
+DEF ARUCO_0 Solid {
+  translation -0.8 1.94 0.4
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/aruco_0.png"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.01 0.2
+      }
+    }
+  ]
+  name "aruco_0"
+}
+DEF ARUCO_1 Solid {
+  translation 0.8 1.94 0.4
+  rotation 0 0 1 3.14159
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/aruco_1.png"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.01 0.2
+      }
+    }
+  ]
+  name "aruco_1"
+}
+DEF ARUCO_2 Solid {
+  translation -0.8 -1.94 0.4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/aruco_2.png"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.01 0.2
+      }
+    }
+  ]
+  name "aruco_2"
+}
+DEF ARUCO_3 Solid {
+  translation 0.8 -1.94 0.4
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/aruco_3.png"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.01 0.2
+      }
+    }
+  ]
+  name "aruco_3"
+}
+DEF ARUCO_4 Solid {
+  translation 1.94 -0.8 0.4
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/aruco_4.png"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.01 0.2
+      }
+    }
+  ]
+  name "aruco_4"
+}
+DEF ARUCO_5 Solid {
+  translation 1.94 0.8 0.4
+  rotation 0 0 1 1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/aruco_5.png"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.01 0.2
+      }
+    }
+  ]
+  name "aruco_5"
+}
+DEF ARUCO_6 Solid {
+  translation -1.94 -0.8 0.4
+  rotation 0 0 1 -1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/aruco_6.png"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.01 0.2
+      }
+    }
+  ]
+  name "aruco_6"
+}
+DEF ARUCO_7 Solid {
+  translation -1.94 0.8 0.4
+  rotation 0 0 1 -1.5708
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColorMap ImageTexture {
+          url [
+            "textures/aruco_7.png"
+          ]
+        }
+        roughness 1
+        metalness 0
+      }
+      geometry Box {
+        size 0.2 0.01 0.2
+      }
+    }
+  ]
+  name "aruco_7"
+}
+TurtleBot3Burger {
+  hidden position_0_0 19478.7238701787
+  hidden position_0_1 21900.07102233234
+  hidden position_0_2 -3689.323260200508
+  hidden position2_0_2 -1.3556723126408456
+  hidden position3_0_2 598.6227226105266
+  hidden rotation_10 0 1 0 1.7023668523620354
+  hidden rotation_11 0 -1 0 2.541121507476576
+  hidden rotation_12 -0.49556394391852726 -0.34698494879400205 -0.7962523612513425 2.177755138053896
+  hidden translation_13 -0.014392955847820257 -0.04839643305699927 0.03714041243815237
+  hidden rotation_13 -0.22011124336128016 0.8482923602348749 0.48161303150257107 4.296651237620822
+  translation 0 0 0.01
+  rotation -0.0016203881218254635 0.0016261834544480925 -0.9999973649313817 -1.570797463953122
+  controller "keyboard_control"
+  supervisor TRUE
+  extensionSlot [
+    RobotisLds01 {
+    }
+    Camera {
+      translation 0 0 0.01
+      fieldOfView 1
+      width 320
+      height 240
+    }
+    InertialUnit {
+      translation 0 0 0.1
+      name "imu"
+    }
+  ]
+}
