@@ -5,7 +5,11 @@
 - **IMU-only**: velocity from accelerometer integration, no wheel odometry
 - **IMU + odometry**: velocity from wheel odometry, heading from the IMU
 
-Developed during an internship at [e-Yantra, IIT Bombay](https://www.e-yantra.org).
+## My work
+
+I designed and implemented the 2D EKF SLAM simulation in this repository, including the Webots setup, ArUco landmark detection, the IMU-only and IMU + odometry EKF variants, visualization and evaluation.
+
+This work was done during my internship at [e-Yantra, IIT Bombay](https://www.e-yantra.org).
 
 ## How it works
 
