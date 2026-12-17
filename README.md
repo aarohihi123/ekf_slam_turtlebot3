@@ -110,6 +110,7 @@ Open `rviz2`, set **Fixed Frame** to `odom`, and add these topics:
 - `/viz/landmarks`, `/viz/gt_landmarks`
 - `/viz/error_text`, `/viz/ekf_velocity_vector` (IMU-only visualizer)
 
+
 ## License
 
-MIT. See [LICENSE](LICENSE).
+This project was originally released under the MIT License as part of an e-Yantra, IIT Bombay repository. The original license and copyright notice are retained in [LICENSE](LICENSE). I do not claim ownership of that license or copyright notice.
